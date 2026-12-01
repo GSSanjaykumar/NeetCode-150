@@ -5,8 +5,28 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-01T08:07:58.415Z",
+  "updatedAt": "2026-12-01T08:13:09.194Z",
   "problems": [
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "NeetCode-150/0238-product-of-array-except-self/",
+      "readmePath": "NeetCode-150/0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0238-product-of-array-except-self.java",
+          "path": "NeetCode-150/0238-product-of-array-except-self/0238-product-of-array-except-self.java",
+          "sha": "1c1e948b73df360aae04fb3af7c1946643b3605a",
+          "lastSyncedAt": "2026-12-01T08:13:09.194Z"
+        }
+      ]
+    },
     {
       "frontendId": "1004",
       "title": "Max Consecutive Ones III",
