@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T08:16:36.237Z",
+  "updatedAt": "2026-12-01T08:18:05.517Z",
   "problems": [
     {
       "frontendId": "3",
@@ -104,6 +104,26 @@
           "path": "NeetCode-150/0125-valid-palindrome/0125-valid-palindrome.java",
           "sha": "ce3546f323f1b6e583e1e8031db5ac13c3920911",
           "lastSyncedAt": "2026-12-01T08:11:25.955Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "168",
+      "title": "Excel Sheet Column Title",
+      "slug": "excel-sheet-column-title",
+      "problemName": "0168-excel-sheet-column-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "folderPath": "NeetCode-150/0168-excel-sheet-column-title/",
+      "readmePath": "NeetCode-150/0168-excel-sheet-column-title/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0168-excel-sheet-column-title.java",
+          "path": "NeetCode-150/0168-excel-sheet-column-title/0168-excel-sheet-column-title.java",
+          "sha": "f12468832cb679318c35dde5cbe836d7771cf003",
+          "lastSyncedAt": "2026-12-01T08:18:05.517Z"
         }
       ]
     },
