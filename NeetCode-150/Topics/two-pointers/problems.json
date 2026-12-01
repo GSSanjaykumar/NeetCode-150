@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T08:08:25.115Z",
+  "updatedAt": "2026-12-01T08:10:34.262Z",
   "problems": [
     {
       "frontendId": "19",
@@ -24,6 +24,26 @@
           "path": "NeetCode-150/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "8ac1a84a6d37fce08a4b4ba06ef277c051163a68",
           "lastSyncedAt": "2026-12-01T08:06:42.818Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "NeetCode-150/0042-trapping-rain-water/",
+      "readmePath": "NeetCode-150/0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0042-trapping-rain-water.java",
+          "path": "NeetCode-150/0042-trapping-rain-water/0042-trapping-rain-water.java",
+          "sha": "59be9b70acefd82bd3b8c73f5575bc6e6f594fbf",
+          "lastSyncedAt": "2026-12-01T08:10:34.262Z"
         }
       ]
     },
