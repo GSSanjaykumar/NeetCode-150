@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T08:16:30.360Z",
+  "updatedAt": "2026-12-01T08:16:36.237Z",
   "problems": [
     {
       "frontendId": "3",
@@ -204,6 +204,26 @@
           "path": "NeetCode-150/0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.java",
           "sha": "2328a189d3c67f3ca54d7117c093c7b3920a81bc",
           "lastSyncedAt": "2026-12-01T08:08:37.428Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "520",
+      "title": "Detect Capital",
+      "slug": "detect-capital",
+      "problemName": "0520-detect-capital",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/detect-capital/",
+      "folderPath": "NeetCode-150/0520-detect-capital/",
+      "readmePath": "NeetCode-150/0520-detect-capital/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0520-detect-capital.java",
+          "path": "NeetCode-150/0520-detect-capital/0520-detect-capital.java",
+          "sha": "c4150fb8969a7289f26f0fc2a38671136d4bff09",
+          "lastSyncedAt": "2026-12-01T08:16:36.237Z"
         }
       ]
     },
