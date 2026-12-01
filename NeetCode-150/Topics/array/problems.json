@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:17:01.719Z",
+  "updatedAt": "2026-12-01T08:19:10.752Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "NeetCode-150/0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.java",
           "sha": "9a38a89d788995abb744d25bdb83c80b22f46179",
           "lastSyncedAt": "2026-12-01T08:11:35.437Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "NeetCode-150/0088-merge-sorted-array/",
+      "readmePath": "NeetCode-150/0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0088-merge-sorted-array.java",
+          "path": "NeetCode-150/0088-merge-sorted-array/0088-merge-sorted-array.java",
+          "sha": "13316eb015f4d417c43a6e1bbbeb93d1c3617dd2",
+          "lastSyncedAt": "2026-12-01T08:19:10.752Z"
         }
       ]
     },
