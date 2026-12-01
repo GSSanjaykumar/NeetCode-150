@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T08:04:15.768Z",
+  "updatedAt": "2026-12-01T08:04:27.534Z",
   "problems": [
     {
       "frontendId": "23",
@@ -43,7 +43,7 @@
           "filename": "0146-lru-cache.java",
           "path": "NeetCode-150/0146-lru-cache/0146-lru-cache.java",
           "sha": "1a1b78d8722b3613622172cd8cb3949faf5b8e3b",
-          "lastSyncedAt": "2026-12-01T08:03:09.202Z"
+          "lastSyncedAt": "2026-12-01T08:04:27.534Z"
         }
       ]
     }
