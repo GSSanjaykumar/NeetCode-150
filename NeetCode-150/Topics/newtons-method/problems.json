@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "newtons-method",
+    "name": "Newton's Method",
+    "tagId": "95680"
+  },
+  "updatedAt": "2026-12-01T08:14:42.961Z",
+  "problems": [
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "NeetCode-150/0069-sqrtx/",
+      "readmePath": "NeetCode-150/0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0069-sqrtx.java",
+          "path": "NeetCode-150/0069-sqrtx/0069-sqrtx.java",
+          "sha": "eda440bbef6d2a04995813e0accc42cec4372ace",
+          "lastSyncedAt": "2026-12-01T08:14:42.961Z"
+        }
+      ]
+    }
+  ]
+}
