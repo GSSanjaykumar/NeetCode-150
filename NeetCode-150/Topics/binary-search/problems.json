@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T08:10:13.350Z",
+  "updatedAt": "2026-12-01T08:10:25.958Z",
   "problems": [
     {
       "frontendId": "4",
@@ -144,6 +144,26 @@
           "path": "NeetCode-150/0441-arranging-coins/0441-arranging-coins.java",
           "sha": "57aaa858b6462471c297c2bd83aa772fcbd0b0d7",
           "lastSyncedAt": "2026-12-01T08:09:14.551Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "NeetCode-150/0704-binary-search/",
+      "readmePath": "NeetCode-150/0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "NeetCode-150/0704-binary-search/0704-binary-search.java",
+          "sha": "297a3eafac100cb8ea009dbf591c3c05d5915149",
+          "lastSyncedAt": "2026-12-01T08:10:25.958Z"
         }
       ]
     },
