@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T08:06:03.056Z",
+  "updatedAt": "2026-12-01T08:08:14.751Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0076-minimum-window-substring/0076-minimum-window-substring.java",
           "sha": "a281f2e584a1ac461f21c24deadcd259861a42cb",
           "lastSyncedAt": "2026-12-01T08:05:18.137Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "problemName": "0424-longest-repeating-character-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+      "folderPath": "NeetCode-150/0424-longest-repeating-character-replacement/",
+      "readmePath": "NeetCode-150/0424-longest-repeating-character-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0424-longest-repeating-character-replacement.java",
+          "path": "NeetCode-150/0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.java",
+          "sha": "959ca06269cf3dd303cc8c3362a501ef9fcd464e",
+          "lastSyncedAt": "2026-12-01T08:08:14.751Z"
         }
       ]
     }
