@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:19:26.383Z",
+  "updatedAt": "2026-12-01T08:19:35.433Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "NeetCode-150/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
           "sha": "cf4045479b1ffdcefdb1bdada9cc4f34f6d8abe5",
           "lastSyncedAt": "2026-12-01T08:09:46.552Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "problemName": "0035-search-insert-position",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/",
+      "folderPath": "NeetCode-150/0035-search-insert-position/",
+      "readmePath": "NeetCode-150/0035-search-insert-position/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0035-search-insert-position.java",
+          "path": "NeetCode-150/0035-search-insert-position/0035-search-insert-position.java",
+          "sha": "41627ea2e541199cf6e3ae4960f2ee920a21337f",
+          "lastSyncedAt": "2026-12-01T08:19:35.433Z"
         }
       ]
     },
