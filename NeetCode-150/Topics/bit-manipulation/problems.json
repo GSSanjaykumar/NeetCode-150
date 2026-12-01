@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T08:15:16.804Z",
+  "updatedAt": "2026-12-01T08:16:42.478Z",
   "problems": [
     {
       "frontendId": "136",
@@ -24,6 +24,26 @@
           "path": "NeetCode-150/0136-single-number/0136-single-number.java",
           "sha": "83147866647b53cf4dd13b2676820a1c0782f172",
           "lastSyncedAt": "2026-12-01T08:15:16.804Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "NeetCode-150/0268-missing-number/",
+      "readmePath": "NeetCode-150/0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0268-missing-number.java",
+          "path": "NeetCode-150/0268-missing-number/0268-missing-number.java",
+          "sha": "075ebabec37fd0fb927a96ef95b6895f1876b60e",
+          "lastSyncedAt": "2026-12-01T08:16:42.478Z"
         }
       ]
     },
