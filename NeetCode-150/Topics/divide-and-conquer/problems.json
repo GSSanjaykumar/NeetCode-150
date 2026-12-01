@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "divide-and-conquer",
+    "name": "Divide and Conquer",
+    "tagId": "12"
+  },
+  "updatedAt": "2026-12-01T08:02:45.314Z",
+  "problems": [
+    {
+      "frontendId": "23",
+      "title": "Merge k Sorted Lists",
+      "slug": "merge-k-sorted-lists",
+      "problemName": "0023-merge-k-sorted-lists",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-k-sorted-lists/",
+      "folderPath": "NeetCode-150/0023-merge-k-sorted-lists/",
+      "readmePath": "NeetCode-150/0023-merge-k-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0023-merge-k-sorted-lists.java",
+          "path": "NeetCode-150/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
+          "sha": "11f62cff576dabdb0f363e554ca5b2a39fdb6b5d",
+          "lastSyncedAt": "2026-12-01T08:02:45.314Z"
+        }
+      ]
+    }
+  ]
+}
