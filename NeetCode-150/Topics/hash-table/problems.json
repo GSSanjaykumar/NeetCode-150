@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T08:12:44.246Z",
+  "updatedAt": "2026-12-01T08:12:58.401Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
           "sha": "eb82fab54e694c84cca0d818c0b738a4c2ff6189",
           "lastSyncedAt": "2026-12-01T08:06:03.056Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "36",
+      "title": "Valid Sudoku",
+      "slug": "valid-sudoku",
+      "problemName": "0036-valid-sudoku",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-sudoku/",
+      "folderPath": "NeetCode-150/0036-valid-sudoku/",
+      "readmePath": "NeetCode-150/0036-valid-sudoku/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0036-valid-sudoku.java",
+          "path": "NeetCode-150/0036-valid-sudoku/0036-valid-sudoku.java",
+          "sha": "366ddaa2f799aa590cfdc213ebc318ae909283fd",
+          "lastSyncedAt": "2026-12-01T08:12:58.401Z"
         }
       ]
     },
