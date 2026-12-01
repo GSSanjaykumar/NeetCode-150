@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T08:09:04.003Z",
+  "updatedAt": "2026-12-01T08:09:14.551Z",
   "problems": [
     {
       "frontendId": "4",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
           "sha": "60db560991ac18c2c5178d9aea7980bb08733ed0",
           "lastSyncedAt": "2026-12-01T08:04:36.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "441",
+      "title": "Arranging Coins",
+      "slug": "arranging-coins",
+      "problemName": "0441-arranging-coins",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/arranging-coins/",
+      "folderPath": "NeetCode-150/0441-arranging-coins/",
+      "readmePath": "NeetCode-150/0441-arranging-coins/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0441-arranging-coins.java",
+          "path": "NeetCode-150/0441-arranging-coins/0441-arranging-coins.java",
+          "sha": "57aaa858b6462471c297c2bd83aa772fcbd0b0d7",
+          "lastSyncedAt": "2026-12-01T08:09:14.551Z"
         }
       ]
     },
