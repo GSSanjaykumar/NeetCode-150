@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T08:17:01.719Z",
+  "updatedAt": "2026-12-01T08:18:14.694Z",
   "problems": [
     {
       "frontendId": "11",
@@ -64,6 +64,26 @@
           "path": "NeetCode-150/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "8ac1a84a6d37fce08a4b4ba06ef277c051163a68",
           "lastSyncedAt": "2026-12-01T08:06:42.818Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "problemName": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+      "folderPath": "NeetCode-150/0028-find-the-index-of-the-first-occurrence-in-a-string/",
+      "readmePath": "NeetCode-150/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.java",
+          "path": "NeetCode-150/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
+          "sha": "405f4a3976128c7e8098395b9a4f6bb2340d6741",
+          "lastSyncedAt": "2026-12-01T08:18:14.694Z"
         }
       ]
     },
