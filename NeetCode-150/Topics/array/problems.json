@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:11:35.437Z",
+  "updatedAt": "2026-12-01T08:11:49.478Z",
   "problems": [
     {
       "frontendId": "1",
@@ -364,6 +364,26 @@
           "path": "NeetCode-150/0704-binary-search/0704-binary-search.java",
           "sha": "297a3eafac100cb8ea009dbf591c3c05d5915149",
           "lastSyncedAt": "2026-12-01T08:10:25.958Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "853",
+      "title": "Car Fleet",
+      "slug": "car-fleet",
+      "problemName": "0853-car-fleet",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/car-fleet/",
+      "folderPath": "NeetCode-150/0853-car-fleet/",
+      "readmePath": "NeetCode-150/0853-car-fleet/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0853-car-fleet.java",
+          "path": "NeetCode-150/0853-car-fleet/0853-car-fleet.java",
+          "sha": "0bb4f58df7e85aa76357fbfad17a7530dc79262c",
+          "lastSyncedAt": "2026-12-01T08:11:49.478Z"
         }
       ]
     },
