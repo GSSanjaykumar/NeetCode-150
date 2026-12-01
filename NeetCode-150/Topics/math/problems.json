@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T08:14:42.961Z",
+  "updatedAt": "2026-12-01T08:15:03.677Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "NeetCode-150/0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "d6a8f1b73df7de6cc89d6dc5a4a0e5611b80081c",
           "lastSyncedAt": "2026-12-01T08:12:14.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "NeetCode-150/0258-add-digits/",
+      "readmePath": "NeetCode-150/0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "NeetCode-150/0258-add-digits/0258-add-digits.java",
+          "sha": "de504c8d8d5e7e83c9537f29d951f16d7ded3f6c",
+          "lastSyncedAt": "2026-12-01T08:15:03.677Z"
         }
       ]
     },
