@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-01T08:13:58.384Z",
+  "updatedAt": "2026-12-01T08:14:20.814Z",
   "problems": [
     {
       "frontendId": "15",
@@ -124,6 +124,26 @@
           "path": "NeetCode-150/0853-car-fleet/0853-car-fleet.java",
           "sha": "0bb4f58df7e85aa76357fbfad17a7530dc79262c",
           "lastSyncedAt": "2026-12-01T08:11:49.478Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1346",
+      "title": "Check If N and Its Double Exist",
+      "slug": "check-if-n-and-its-double-exist",
+      "problemName": "1346-check-if-n-and-its-double-exist",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-n-and-its-double-exist/",
+      "folderPath": "NeetCode-150/1346-check-if-n-and-its-double-exist/",
+      "readmePath": "NeetCode-150/1346-check-if-n-and-its-double-exist/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1346-check-if-n-and-its-double-exist.java",
+          "path": "NeetCode-150/1346-check-if-n-and-its-double-exist/1346-check-if-n-and-its-double-exist.java",
+          "sha": "fbe5f8253806acee4813146bffbe88ff2c55497c",
+          "lastSyncedAt": "2026-12-01T08:14:20.814Z"
         }
       ]
     }
