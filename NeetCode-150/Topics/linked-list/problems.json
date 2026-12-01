@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T08:02:45.314Z",
+  "updatedAt": "2026-12-01T08:03:09.202Z",
   "problems": [
     {
       "frontendId": "23",
@@ -24,6 +24,26 @@
           "path": "NeetCode-150/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
           "sha": "11f62cff576dabdb0f363e554ca5b2a39fdb6b5d",
           "lastSyncedAt": "2026-12-01T08:02:45.314Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "146",
+      "title": "LRU Cache",
+      "slug": "lru-cache",
+      "problemName": "0146-lru-cache",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lru-cache/",
+      "folderPath": "NeetCode-150/0146-lru-cache/",
+      "readmePath": "NeetCode-150/0146-lru-cache/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0146-lru-cache.java",
+          "path": "NeetCode-150/0146-lru-cache/0146-lru-cache.java",
+          "sha": "1a1b78d8722b3613622172cd8cb3949faf5b8e3b",
+          "lastSyncedAt": "2026-12-01T08:03:09.202Z"
         }
       ]
     }
