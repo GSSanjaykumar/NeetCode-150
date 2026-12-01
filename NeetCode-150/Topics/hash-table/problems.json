@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T08:08:37.428Z",
+  "updatedAt": "2026-12-01T08:09:32.812Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "NeetCode-150/0567-permutation-in-string/0567-permutation-in-string.java",
           "sha": "5f240841ed4a7b025d8321f9282efc1b36f22f4b",
           "lastSyncedAt": "2026-12-01T08:08:25.115Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "981",
+      "title": "Time Based Key-Value Store",
+      "slug": "time-based-key-value-store",
+      "problemName": "0981-time-based-key-value-store",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/time-based-key-value-store/",
+      "folderPath": "NeetCode-150/0981-time-based-key-value-store/",
+      "readmePath": "NeetCode-150/0981-time-based-key-value-store/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0981-time-based-key-value-store.java",
+          "path": "NeetCode-150/0981-time-based-key-value-store/0981-time-based-key-value-store.java",
+          "sha": "b7dc7d1c4949610b7d68983eba76d6d1b06afcda",
+          "lastSyncedAt": "2026-12-01T08:09:32.812Z"
         }
       ]
     }
