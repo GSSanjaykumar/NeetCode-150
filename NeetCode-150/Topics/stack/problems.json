@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T08:12:24.368Z",
+  "updatedAt": "2026-12-01T08:12:32.818Z",
   "problems": [
+    {
+      "frontendId": "20",
+      "title": "Valid Parentheses",
+      "slug": "valid-parentheses",
+      "problemName": "0020-valid-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parentheses/",
+      "folderPath": "NeetCode-150/0020-valid-parentheses/",
+      "readmePath": "NeetCode-150/0020-valid-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0020-valid-parentheses.java",
+          "path": "NeetCode-150/0020-valid-parentheses/0020-valid-parentheses.java",
+          "sha": "93e62bade46c4bea46de218ce99d550eb38f8423",
+          "lastSyncedAt": "2026-12-01T08:12:32.818Z"
+        }
+      ]
+    },
     {
       "frontendId": "42",
       "title": "Trapping Rain Water",
