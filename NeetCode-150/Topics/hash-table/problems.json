@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T08:14:55.214Z",
+  "updatedAt": "2026-12-01T08:15:25.649Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "NeetCode-150/0146-lru-cache/0146-lru-cache.java",
           "sha": "1a1b78d8722b3613622172cd8cb3949faf5b8e3b",
           "lastSyncedAt": "2026-12-01T08:04:27.534Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "NeetCode-150/0169-majority-element/",
+      "readmePath": "NeetCode-150/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "NeetCode-150/0169-majority-element/0169-majority-element.java",
+          "sha": "dc5f792ae69f5f0d6c2a5ecd4a1429e5086d5f05",
+          "lastSyncedAt": "2026-12-01T08:15:25.649Z"
         }
       ]
     },
