@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T08:14:33.639Z",
+  "updatedAt": "2026-12-01T08:14:42.961Z",
   "problems": [
     {
       "frontendId": "4",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
           "sha": "cf4045479b1ffdcefdb1bdada9cc4f34f6d8abe5",
           "lastSyncedAt": "2026-12-01T08:09:46.552Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "69",
+      "title": "Sqrt(x)",
+      "slug": "sqrtx",
+      "problemName": "0069-sqrtx",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sqrtx/",
+      "folderPath": "NeetCode-150/0069-sqrtx/",
+      "readmePath": "NeetCode-150/0069-sqrtx/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0069-sqrtx.java",
+          "path": "NeetCode-150/0069-sqrtx/0069-sqrtx.java",
+          "sha": "eda440bbef6d2a04995813e0accc42cec4372ace",
+          "lastSyncedAt": "2026-12-01T08:14:42.961Z"
         }
       ]
     },
