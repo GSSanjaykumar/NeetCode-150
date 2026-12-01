@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-12-01T08:15:03.677Z",
+  "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "NeetCode-150/0258-add-digits/",
+      "readmePath": "NeetCode-150/0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "NeetCode-150/0258-add-digits/0258-add-digits.java",
+          "sha": "de504c8d8d5e7e83c9537f29d951f16d7ded3f6c",
+          "lastSyncedAt": "2026-12-01T08:15:03.677Z"
+        }
+      ]
+    }
+  ]
+}
