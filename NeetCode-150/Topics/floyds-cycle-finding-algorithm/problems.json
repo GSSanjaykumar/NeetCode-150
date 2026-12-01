@@ -5,8 +5,28 @@
     "name": "Floyd's Cycle Finding Algorithm",
     "tagId": "122033"
   },
-  "updatedAt": "2026-12-01T08:04:36.558Z",
+  "updatedAt": "2026-12-01T08:07:02.787Z",
   "problems": [
+    {
+      "frontendId": "141",
+      "title": "Linked List Cycle",
+      "slug": "linked-list-cycle",
+      "problemName": "0141-linked-list-cycle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/linked-list-cycle/",
+      "folderPath": "NeetCode-150/0141-linked-list-cycle/",
+      "readmePath": "NeetCode-150/0141-linked-list-cycle/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0141-linked-list-cycle.java",
+          "path": "NeetCode-150/0141-linked-list-cycle/0141-linked-list-cycle.java",
+          "sha": "2b7bdae82e93e7046fdcf8a5ae2f028fc826a0f0",
+          "lastSyncedAt": "2026-12-01T08:07:02.787Z"
+        }
+      ]
+    },
     {
       "frontendId": "287",
       "title": "Find the Duplicate Number",
