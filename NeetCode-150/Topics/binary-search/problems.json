@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search",
+    "name": "Binary Search",
+    "tagId": "11"
+  },
+  "updatedAt": "2026-12-01T08:03:27.117Z",
+  "problems": [
+    {
+      "frontendId": "287",
+      "title": "Find the Duplicate Number",
+      "slug": "find-the-duplicate-number",
+      "problemName": "0287-find-the-duplicate-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-duplicate-number/",
+      "folderPath": "NeetCode-150/0287-find-the-duplicate-number/",
+      "readmePath": "NeetCode-150/0287-find-the-duplicate-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0287-find-the-duplicate-number.java",
+          "path": "NeetCode-150/0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
+          "sha": "60db560991ac18c2c5178d9aea7980bb08733ed0",
+          "lastSyncedAt": "2026-12-01T08:03:27.117Z"
+        }
+      ]
+    }
+  ]
+}
