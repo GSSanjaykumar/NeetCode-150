@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "union-find",
+    "name": "Union-Find",
+    "tagId": "23"
+  },
+  "updatedAt": "2026-12-01T08:12:44.246Z",
+  "problems": [
+    {
+      "frontendId": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "problemName": "0128-longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "folderPath": "NeetCode-150/0128-longest-consecutive-sequence/",
+      "readmePath": "NeetCode-150/0128-longest-consecutive-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0128-longest-consecutive-sequence.java",
+          "path": "NeetCode-150/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.java",
+          "sha": "afe227617e4f48c5a776fb35496b3eb118538387",
+          "lastSyncedAt": "2026-12-01T08:12:44.246Z"
+        }
+      ]
+    }
+  ]
+}
