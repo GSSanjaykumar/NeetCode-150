@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T08:14:07.901Z",
+  "updatedAt": "2026-12-01T08:14:20.814Z",
   "problems": [
     {
       "frontendId": "4",
@@ -244,6 +244,26 @@
           "path": "NeetCode-150/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.java",
           "sha": "c8dd834e09d0d10998d19aea73db34124160521b",
           "lastSyncedAt": "2026-12-01T08:07:58.415Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1346",
+      "title": "Check If N and Its Double Exist",
+      "slug": "check-if-n-and-its-double-exist",
+      "problemName": "1346-check-if-n-and-its-double-exist",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-n-and-its-double-exist/",
+      "folderPath": "NeetCode-150/1346-check-if-n-and-its-double-exist/",
+      "readmePath": "NeetCode-150/1346-check-if-n-and-its-double-exist/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1346-check-if-n-and-its-double-exist.java",
+          "path": "NeetCode-150/1346-check-if-n-and-its-double-exist/1346-check-if-n-and-its-double-exist.java",
+          "sha": "fbe5f8253806acee4813146bffbe88ff2c55497c",
+          "lastSyncedAt": "2026-12-01T08:14:20.814Z"
         }
       ]
     },
