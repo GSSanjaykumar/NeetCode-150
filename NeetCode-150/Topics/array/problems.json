@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:08:46.264Z",
+  "updatedAt": "2026-12-01T08:08:56.449Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "NeetCode-150/0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
           "sha": "60db560991ac18c2c5178d9aea7980bb08733ed0",
           "lastSyncedAt": "2026-12-01T08:04:36.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "problemName": "0643-maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "NeetCode-150/0643-maximum-average-subarray-i/",
+      "readmePath": "NeetCode-150/0643-maximum-average-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0643-maximum-average-subarray-i.java",
+          "path": "NeetCode-150/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
+          "sha": "a5256e9166691aa40a2b06468bdf6ddd1c10373b",
+          "lastSyncedAt": "2026-12-01T08:08:56.449Z"
         }
       ]
     },
