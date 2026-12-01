@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-01T08:16:42.478Z",
+  "updatedAt": "2026-12-01T08:17:12.729Z",
   "problems": [
     {
       "frontendId": "136",
@@ -64,6 +64,26 @@
           "path": "NeetCode-150/0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
           "sha": "60db560991ac18c2c5178d9aea7980bb08733ed0",
           "lastSyncedAt": "2026-12-01T08:04:36.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "342",
+      "title": "Power of Four",
+      "slug": "power-of-four",
+      "problemName": "0342-power-of-four",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-four/",
+      "folderPath": "NeetCode-150/0342-power-of-four/",
+      "readmePath": "NeetCode-150/0342-power-of-four/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0342-power-of-four.java",
+          "path": "NeetCode-150/0342-power-of-four/0342-power-of-four.java",
+          "sha": "ba105fcd56b06de29f1dc8c004d9c48f090ced0d",
+          "lastSyncedAt": "2026-12-01T08:17:12.729Z"
         }
       ]
     }
