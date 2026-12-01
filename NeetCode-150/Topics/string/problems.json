@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2026-12-01T08:05:18.137Z",
+  "problems": [
+    {
+      "frontendId": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "problemName": "0076-minimum-window-substring",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+      "folderPath": "NeetCode-150/0076-minimum-window-substring/",
+      "readmePath": "NeetCode-150/0076-minimum-window-substring/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0076-minimum-window-substring.java",
+          "path": "NeetCode-150/0076-minimum-window-substring/0076-minimum-window-substring.java",
+          "sha": "a281f2e584a1ac461f21c24deadcd259861a42cb",
+          "lastSyncedAt": "2026-12-01T08:05:18.137Z"
+        }
+      ]
+    }
+  ]
+}
