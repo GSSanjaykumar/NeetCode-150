@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T08:15:03.677Z",
+  "updatedAt": "2026-12-01T08:15:47.528Z",
   "problems": [
     {
       "frontendId": "2",
@@ -84,6 +84,26 @@
           "path": "NeetCode-150/0258-add-digits/0258-add-digits.java",
           "sha": "de504c8d8d5e7e83c9537f29d951f16d7ded3f6c",
           "lastSyncedAt": "2026-12-01T08:15:03.677Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "367",
+      "title": "Valid Perfect Square",
+      "slug": "valid-perfect-square",
+      "problemName": "0367-valid-perfect-square",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-perfect-square/",
+      "folderPath": "NeetCode-150/0367-valid-perfect-square/",
+      "readmePath": "NeetCode-150/0367-valid-perfect-square/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0367-valid-perfect-square.java",
+          "path": "NeetCode-150/0367-valid-perfect-square/0367-valid-perfect-square.java",
+          "sha": "d4b5bc277a1faee006ab20c7525c081839fcdadd",
+          "lastSyncedAt": "2026-12-01T08:15:47.528Z"
         }
       ]
     },
