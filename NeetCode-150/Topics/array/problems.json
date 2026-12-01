@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:19:10.752Z",
+  "updatedAt": "2026-12-01T08:19:26.383Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "NeetCode-150/0049-group-anagrams/0049-group-anagrams.java",
           "sha": "ff0b2b128b1dfd3788d083e0bc0570b86cf37061",
           "lastSyncedAt": "2026-12-01T08:13:44.952Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "NeetCode-150/0066-plus-one/",
+      "readmePath": "NeetCode-150/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0066-plus-one.java",
+          "path": "NeetCode-150/0066-plus-one/0066-plus-one.java",
+          "sha": "681289d6d6e81312173fc7de129a3c1c056af15b",
+          "lastSyncedAt": "2026-12-01T08:19:26.383Z"
         }
       ]
     },
