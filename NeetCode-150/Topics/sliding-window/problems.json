@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-01T08:06:03.056Z",
+  "updatedAt": "2026-12-01T08:07:35.749Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0076-minimum-window-substring/0076-minimum-window-substring.java",
           "sha": "a281f2e584a1ac461f21c24deadcd259861a42cb",
           "lastSyncedAt": "2026-12-01T08:05:18.137Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "NeetCode-150/0219-contains-duplicate-ii/",
+      "readmePath": "NeetCode-150/0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0219-contains-duplicate-ii.java",
+          "path": "NeetCode-150/0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
+          "sha": "bcd7b5f7b3be401ecdff024faaeaf4371a49b38d",
+          "lastSyncedAt": "2026-12-01T08:07:35.749Z"
         }
       ]
     },
