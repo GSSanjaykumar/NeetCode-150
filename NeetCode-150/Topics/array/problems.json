@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:15:16.804Z",
+  "updatedAt": "2026-12-01T08:15:25.649Z",
   "problems": [
     {
       "frontendId": "1",
@@ -344,6 +344,26 @@
           "path": "NeetCode-150/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "00fa530b92fc453f7b3343394b6fc384aafd2530",
           "lastSyncedAt": "2026-12-01T08:11:15.278Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "NeetCode-150/0169-majority-element/",
+      "readmePath": "NeetCode-150/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "NeetCode-150/0169-majority-element/0169-majority-element.java",
+          "sha": "dc5f792ae69f5f0d6c2a5ecd4a1429e5086d5f05",
+          "lastSyncedAt": "2026-12-01T08:15:25.649Z"
         }
       ]
     },
