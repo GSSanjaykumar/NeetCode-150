@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-01T08:16:18.886Z",
+  "updatedAt": "2026-12-01T08:16:30.360Z",
   "problems": [
     {
       "frontendId": "3",
@@ -224,6 +224,26 @@
           "path": "NeetCode-150/0567-permutation-in-string/0567-permutation-in-string.java",
           "sha": "5f240841ed4a7b025d8321f9282efc1b36f22f4b",
           "lastSyncedAt": "2026-12-01T08:08:25.115Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "709",
+      "title": "To Lower Case",
+      "slug": "to-lower-case",
+      "problemName": "0709-to-lower-case",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/to-lower-case/",
+      "folderPath": "NeetCode-150/0709-to-lower-case/",
+      "readmePath": "NeetCode-150/0709-to-lower-case/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0709-to-lower-case.java",
+          "path": "NeetCode-150/0709-to-lower-case/0709-to-lower-case.java",
+          "sha": "77c8e9c11200b1b5872063ba82cb3957c62fc0cc",
+          "lastSyncedAt": "2026-12-01T08:16:30.360Z"
         }
       ]
     },
