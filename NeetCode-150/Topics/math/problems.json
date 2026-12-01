@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T08:17:24.510Z",
+  "updatedAt": "2026-12-01T08:17:32.838Z",
   "problems": [
     {
       "frontendId": "2",
@@ -64,6 +64,26 @@
           "path": "NeetCode-150/0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "d6a8f1b73df7de6cc89d6dc5a4a0e5611b80081c",
           "lastSyncedAt": "2026-12-01T08:12:14.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "231",
+      "title": "Power of Two",
+      "slug": "power-of-two",
+      "problemName": "0231-power-of-two",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-two/",
+      "folderPath": "NeetCode-150/0231-power-of-two/",
+      "readmePath": "NeetCode-150/0231-power-of-two/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0231-power-of-two.java",
+          "path": "NeetCode-150/0231-power-of-two/0231-power-of-two.java",
+          "sha": "4f95913c4e7651ae1051b7f7e25d9a3579c642eb",
+          "lastSyncedAt": "2026-12-01T08:17:32.838Z"
         }
       ]
     },
