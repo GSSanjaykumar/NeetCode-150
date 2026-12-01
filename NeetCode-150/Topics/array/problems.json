@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:05:46.085Z",
+  "updatedAt": "2026-12-01T08:07:35.749Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "NeetCode-150/0001-two-sum/0001-two-sum.java",
           "sha": "5ef2ab1d75282b349dad217bc0124546b9cec2b8",
           "lastSyncedAt": "2026-12-01T08:05:46.085Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "219",
+      "title": "Contains Duplicate II",
+      "slug": "contains-duplicate-ii",
+      "problemName": "0219-contains-duplicate-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate-ii/",
+      "folderPath": "NeetCode-150/0219-contains-duplicate-ii/",
+      "readmePath": "NeetCode-150/0219-contains-duplicate-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0219-contains-duplicate-ii.java",
+          "path": "NeetCode-150/0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
+          "sha": "bcd7b5f7b3be401ecdff024faaeaf4371a49b38d",
+          "lastSyncedAt": "2026-12-01T08:07:35.749Z"
         }
       ]
     },
