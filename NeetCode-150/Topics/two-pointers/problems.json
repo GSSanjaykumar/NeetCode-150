@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T08:18:43.146Z",
+  "updatedAt": "2026-12-01T08:19:10.752Z",
   "problems": [
     {
       "frontendId": "11",
@@ -104,6 +104,26 @@
           "path": "NeetCode-150/0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "59be9b70acefd82bd3b8c73f5575bc6e6f594fbf",
           "lastSyncedAt": "2026-12-01T08:10:34.262Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "NeetCode-150/0088-merge-sorted-array/",
+      "readmePath": "NeetCode-150/0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0088-merge-sorted-array.java",
+          "path": "NeetCode-150/0088-merge-sorted-array/0088-merge-sorted-array.java",
+          "sha": "13316eb015f4d417c43a6e1bbbeb93d1c3617dd2",
+          "lastSyncedAt": "2026-12-01T08:19:10.752Z"
         }
       ]
     },
