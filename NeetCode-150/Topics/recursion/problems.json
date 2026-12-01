@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T08:06:12.807Z",
+  "updatedAt": "2026-12-01T08:06:50.996Z",
   "problems": [
     {
       "frontendId": "2",
@@ -24,6 +24,26 @@
           "path": "NeetCode-150/0002-add-two-numbers/0002-add-two-numbers.java",
           "sha": "f122618d4d1dbec1b7c951205fe132dd220bd867",
           "lastSyncedAt": "2026-12-01T08:05:30.751Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "143",
+      "title": "Reorder List",
+      "slug": "reorder-list",
+      "problemName": "0143-reorder-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reorder-list/",
+      "folderPath": "NeetCode-150/0143-reorder-list/",
+      "readmePath": "NeetCode-150/0143-reorder-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0143-reorder-list.java",
+          "path": "NeetCode-150/0143-reorder-list/0143-reorder-list.java",
+          "sha": "b74efe6b8bbcb4872ba520f5d51dea07de2c277c",
+          "lastSyncedAt": "2026-12-01T08:06:50.996Z"
         }
       ]
     },
