@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T08:13:58.384Z",
+  "updatedAt": "2026-12-01T08:14:07.901Z",
   "problems": [
     {
       "frontendId": "1",
@@ -344,6 +344,26 @@
           "path": "NeetCode-150/0981-time-based-key-value-store/0981-time-based-key-value-store.java",
           "sha": "b7dc7d1c4949610b7d68983eba76d6d1b06afcda",
           "lastSyncedAt": "2026-12-01T08:09:32.812Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2540",
+      "title": "Minimum Common Value",
+      "slug": "minimum-common-value",
+      "problemName": "2540-minimum-common-value",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-common-value/",
+      "folderPath": "NeetCode-150/2540-minimum-common-value/",
+      "readmePath": "NeetCode-150/2540-minimum-common-value/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2540-minimum-common-value.java",
+          "path": "NeetCode-150/2540-minimum-common-value/2540-minimum-common-value.java",
+          "sha": "0cd577450890fc37ae12528e8346163131e65650",
+          "lastSyncedAt": "2026-12-01T08:14:07.901Z"
         }
       ]
     }
