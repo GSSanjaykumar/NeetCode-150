@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T08:12:58.401Z",
+  "updatedAt": "2026-12-01T08:13:18.179Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "NeetCode-150/0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
           "sha": "bcd7b5f7b3be401ecdff024faaeaf4371a49b38d",
           "lastSyncedAt": "2026-12-01T08:07:35.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "NeetCode-150/0347-top-k-frequent-elements/",
+      "readmePath": "NeetCode-150/0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0347-top-k-frequent-elements.java",
+          "path": "NeetCode-150/0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
+          "sha": "0b682c99aef11e4be1880c24b41865ec733a1135",
+          "lastSyncedAt": "2026-12-01T08:13:18.179Z"
         }
       ]
     },
