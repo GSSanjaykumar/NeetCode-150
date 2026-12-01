@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T08:09:32.812Z",
+  "updatedAt": "2026-12-01T08:12:24.368Z",
   "problems": [
     {
       "frontendId": "146",
@@ -24,6 +24,26 @@
           "path": "NeetCode-150/0146-lru-cache/0146-lru-cache.java",
           "sha": "1a1b78d8722b3613622172cd8cb3949faf5b8e3b",
           "lastSyncedAt": "2026-12-01T08:04:27.534Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "NeetCode-150/0155-min-stack/",
+      "readmePath": "NeetCode-150/0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0155-min-stack.java",
+          "path": "NeetCode-150/0155-min-stack/0155-min-stack.java",
+          "sha": "cc438f4d2e2765f28704c17eea4748674ecd0f5b",
+          "lastSyncedAt": "2026-12-01T08:12:24.368Z"
         }
       ]
     },
