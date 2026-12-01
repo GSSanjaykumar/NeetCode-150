@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:09:55.348Z",
+  "updatedAt": "2026-12-01T08:10:03.503Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "NeetCode-150/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
           "sha": "a5256e9166691aa40a2b06468bdf6ddd1c10373b",
           "lastSyncedAt": "2026-12-01T08:08:56.449Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "875",
+      "title": "Koko Eating Bananas",
+      "slug": "koko-eating-bananas",
+      "problemName": "0875-koko-eating-bananas",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/koko-eating-bananas/",
+      "folderPath": "NeetCode-150/0875-koko-eating-bananas/",
+      "readmePath": "NeetCode-150/0875-koko-eating-bananas/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0875-koko-eating-bananas.java",
+          "path": "NeetCode-150/0875-koko-eating-bananas/0875-koko-eating-bananas.java",
+          "sha": "b15334ce7235d3e876ae5adffed2862f0dd6bbc6",
+          "lastSyncedAt": "2026-12-01T08:10:03.503Z"
         }
       ]
     },
