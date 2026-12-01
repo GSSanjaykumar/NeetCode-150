@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T08:06:50.996Z",
+  "updatedAt": "2026-12-01T08:10:34.262Z",
   "problems": [
+    {
+      "frontendId": "42",
+      "title": "Trapping Rain Water",
+      "slug": "trapping-rain-water",
+      "problemName": "0042-trapping-rain-water",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/trapping-rain-water/",
+      "folderPath": "NeetCode-150/0042-trapping-rain-water/",
+      "readmePath": "NeetCode-150/0042-trapping-rain-water/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0042-trapping-rain-water.java",
+          "path": "NeetCode-150/0042-trapping-rain-water/0042-trapping-rain-water.java",
+          "sha": "59be9b70acefd82bd3b8c73f5575bc6e6f594fbf",
+          "lastSyncedAt": "2026-12-01T08:10:34.262Z"
+        }
+      ]
+    },
     {
       "frontendId": "143",
       "title": "Reorder List",
