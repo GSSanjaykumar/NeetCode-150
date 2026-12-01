@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-01T08:19:10.752Z",
+  "updatedAt": "2026-12-01T08:19:44.235Z",
   "problems": [
     {
       "frontendId": "11",
@@ -64,6 +64,26 @@
           "path": "NeetCode-150/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "8ac1a84a6d37fce08a4b4ba06ef277c051163a68",
           "lastSyncedAt": "2026-12-01T08:06:42.818Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "NeetCode-150/0027-remove-element/",
+      "readmePath": "NeetCode-150/0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0027-remove-element.java",
+          "path": "NeetCode-150/0027-remove-element/0027-remove-element.java",
+          "sha": "cf5eb8cfda6cfdb4192b4c68ad1562b8519c460a",
+          "lastSyncedAt": "2026-12-01T08:19:44.235Z"
         }
       ]
     },
