@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:14:20.814Z",
+  "updatedAt": "2026-12-01T08:15:16.804Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "NeetCode-150/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.java",
           "sha": "afe227617e4f48c5a776fb35496b3eb118538387",
           "lastSyncedAt": "2026-12-01T08:12:44.246Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "NeetCode-150/0136-single-number/",
+      "readmePath": "NeetCode-150/0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0136-single-number.java",
+          "path": "NeetCode-150/0136-single-number/0136-single-number.java",
+          "sha": "83147866647b53cf4dd13b2676820a1c0782f172",
+          "lastSyncedAt": "2026-12-01T08:15:16.804Z"
         }
       ]
     },
