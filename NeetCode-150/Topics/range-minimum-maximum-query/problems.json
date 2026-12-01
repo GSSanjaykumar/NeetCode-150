@@ -5,8 +5,28 @@
     "name": "Range Minimum/Maximum Query",
     "tagId": "122086"
   },
-  "updatedAt": "2026-12-01T08:04:53.969Z",
+  "updatedAt": "2026-12-01T08:11:35.437Z",
   "problems": [
+    {
+      "frontendId": "84",
+      "title": "Largest Rectangle in Histogram",
+      "slug": "largest-rectangle-in-histogram",
+      "problemName": "0084-largest-rectangle-in-histogram",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+      "folderPath": "NeetCode-150/0084-largest-rectangle-in-histogram/",
+      "readmePath": "NeetCode-150/0084-largest-rectangle-in-histogram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0084-largest-rectangle-in-histogram.java",
+          "path": "NeetCode-150/0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.java",
+          "sha": "9a38a89d788995abb744d25bdb83c80b22f46179",
+          "lastSyncedAt": "2026-12-01T08:11:35.437Z"
+        }
+      ]
+    },
     {
       "frontendId": "239",
       "title": "Sliding Window Maximum",
