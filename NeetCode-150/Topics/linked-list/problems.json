@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T08:07:02.787Z",
+  "updatedAt": "2026-12-01T08:07:17.788Z",
   "problems": [
     {
       "frontendId": "2",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "8ac1a84a6d37fce08a4b4ba06ef277c051163a68",
           "lastSyncedAt": "2026-12-01T08:06:42.818Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "problemName": "0021-merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "folderPath": "NeetCode-150/0021-merge-two-sorted-lists/",
+      "readmePath": "NeetCode-150/0021-merge-two-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0021-merge-two-sorted-lists.java",
+          "path": "NeetCode-150/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
+          "sha": "b385d00526277f41e6be67fd52acda522de30a4e",
+          "lastSyncedAt": "2026-12-01T08:07:17.788Z"
         }
       ]
     },
