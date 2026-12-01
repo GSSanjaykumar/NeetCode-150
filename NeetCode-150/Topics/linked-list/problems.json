@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-01T08:05:55.219Z",
+  "updatedAt": "2026-12-01T08:06:12.807Z",
   "problems": [
     {
       "frontendId": "2",
@@ -84,6 +84,26 @@
           "path": "NeetCode-150/0146-lru-cache/0146-lru-cache.java",
           "sha": "1a1b78d8722b3613622172cd8cb3949faf5b8e3b",
           "lastSyncedAt": "2026-12-01T08:04:27.534Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "234",
+      "title": "Palindrome Linked List",
+      "slug": "palindrome-linked-list",
+      "problemName": "0234-palindrome-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-linked-list/",
+      "folderPath": "NeetCode-150/0234-palindrome-linked-list/",
+      "readmePath": "NeetCode-150/0234-palindrome-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0234-palindrome-linked-list.java",
+          "path": "NeetCode-150/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
+          "sha": "9f3fcf58a56352ba6491c7b9a582a6d55a0d56ab",
+          "lastSyncedAt": "2026-12-01T08:06:12.807Z"
         }
       ]
     }
