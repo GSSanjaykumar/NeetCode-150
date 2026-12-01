@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T08:11:15.278Z",
+  "updatedAt": "2026-12-01T08:14:07.901Z",
   "problems": [
     {
       "frontendId": "4",
@@ -244,6 +244,26 @@
           "path": "NeetCode-150/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.java",
           "sha": "c8dd834e09d0d10998d19aea73db34124160521b",
           "lastSyncedAt": "2026-12-01T08:07:58.415Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2540",
+      "title": "Minimum Common Value",
+      "slug": "minimum-common-value",
+      "problemName": "2540-minimum-common-value",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-common-value/",
+      "folderPath": "NeetCode-150/2540-minimum-common-value/",
+      "readmePath": "NeetCode-150/2540-minimum-common-value/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2540-minimum-common-value.java",
+          "path": "NeetCode-150/2540-minimum-common-value/2540-minimum-common-value.java",
+          "sha": "0cd577450890fc37ae12528e8346163131e65650",
+          "lastSyncedAt": "2026-12-01T08:14:07.901Z"
         }
       ]
     }
