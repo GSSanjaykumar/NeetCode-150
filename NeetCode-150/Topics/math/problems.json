@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T08:05:30.751Z",
+  "updatedAt": "2026-12-01T08:09:14.551Z",
   "problems": [
     {
       "frontendId": "2",
@@ -24,6 +24,26 @@
           "path": "NeetCode-150/0002-add-two-numbers/0002-add-two-numbers.java",
           "sha": "f122618d4d1dbec1b7c951205fe132dd220bd867",
           "lastSyncedAt": "2026-12-01T08:05:30.751Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "441",
+      "title": "Arranging Coins",
+      "slug": "arranging-coins",
+      "problemName": "0441-arranging-coins",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/arranging-coins/",
+      "folderPath": "NeetCode-150/0441-arranging-coins/",
+      "readmePath": "NeetCode-150/0441-arranging-coins/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0441-arranging-coins.java",
+          "path": "NeetCode-150/0441-arranging-coins/0441-arranging-coins.java",
+          "sha": "57aaa858b6462471c297c2bd83aa772fcbd0b0d7",
+          "lastSyncedAt": "2026-12-01T08:09:14.551Z"
         }
       ]
     }
