@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T08:17:42.395Z",
+  "updatedAt": "2026-12-01T15:27:04.363Z",
   "problems": [
     {
       "frontendId": "2",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
           "sha": "b385d00526277f41e6be67fd52acda522de30a4e",
           "lastSyncedAt": "2026-12-01T08:07:17.788Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "25",
+      "title": "Reverse Nodes in k-Group",
+      "slug": "reverse-nodes-in-k-group",
+      "problemName": "0025-reverse-nodes-in-k-group",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+      "folderPath": "NeetCode-150/0025-reverse-nodes-in-k-group/",
+      "readmePath": "NeetCode-150/0025-reverse-nodes-in-k-group/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0025-reverse-nodes-in-k-group.java",
+          "path": "NeetCode-150/0025-reverse-nodes-in-k-group/0025-reverse-nodes-in-k-group.java",
+          "sha": "e456a9db7181f681498fed6fee7c0fb69bffcaa5",
+          "lastSyncedAt": "2026-12-01T15:27:04.363Z"
         }
       ]
     },
