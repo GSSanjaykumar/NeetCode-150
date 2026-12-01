@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-01T08:17:59.333Z",
+  "updatedAt": "2026-12-01T08:18:05.517Z",
   "problems": [
     {
       "frontendId": "2",
@@ -84,6 +84,26 @@
           "path": "NeetCode-150/0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
           "sha": "d6a8f1b73df7de6cc89d6dc5a4a0e5611b80081c",
           "lastSyncedAt": "2026-12-01T08:12:14.530Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "168",
+      "title": "Excel Sheet Column Title",
+      "slug": "excel-sheet-column-title",
+      "problemName": "0168-excel-sheet-column-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "folderPath": "NeetCode-150/0168-excel-sheet-column-title/",
+      "readmePath": "NeetCode-150/0168-excel-sheet-column-title/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0168-excel-sheet-column-title.java",
+          "path": "NeetCode-150/0168-excel-sheet-column-title/0168-excel-sheet-column-title.java",
+          "sha": "f12468832cb679318c35dde5cbe836d7771cf003",
+          "lastSyncedAt": "2026-12-01T08:18:05.517Z"
         }
       ]
     },
