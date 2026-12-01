@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-01T08:17:12.729Z",
+  "updatedAt": "2026-12-01T08:17:24.510Z",
   "problems": [
     {
       "frontendId": "2",
@@ -104,6 +104,26 @@
           "path": "NeetCode-150/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
           "sha": "9f3fcf58a56352ba6491c7b9a582a6d55a0d56ab",
           "lastSyncedAt": "2026-12-01T08:06:12.807Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "326",
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "problemName": "0326-power-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-three/",
+      "folderPath": "NeetCode-150/0326-power-of-three/",
+      "readmePath": "NeetCode-150/0326-power-of-three/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0326-power-of-three.java",
+          "path": "NeetCode-150/0326-power-of-three/0326-power-of-three.java",
+          "sha": "b411546305e09692ca50d6534828eb6596748b51",
+          "lastSyncedAt": "2026-12-01T08:17:24.510Z"
         }
       ]
     },
