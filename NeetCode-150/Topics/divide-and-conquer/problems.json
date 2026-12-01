@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-01T08:13:18.179Z",
+  "updatedAt": "2026-12-01T08:15:25.649Z",
   "problems": [
     {
       "frontendId": "4",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
           "sha": "11f62cff576dabdb0f363e554ca5b2a39fdb6b5d",
           "lastSyncedAt": "2026-12-01T08:04:15.768Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "NeetCode-150/0169-majority-element/",
+      "readmePath": "NeetCode-150/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "NeetCode-150/0169-majority-element/0169-majority-element.java",
+          "sha": "dc5f792ae69f5f0d6c2a5ecd4a1429e5086d5f05",
+          "lastSyncedAt": "2026-12-01T08:15:25.649Z"
         }
       ]
     },
