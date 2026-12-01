@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-01T08:10:25.958Z",
+  "updatedAt": "2026-12-01T08:11:15.278Z",
   "problems": [
     {
       "frontendId": "4",
@@ -104,6 +104,26 @@
           "path": "NeetCode-150/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
           "sha": "5c14a040290ace10b9fe33d9437e867ae4528b11",
           "lastSyncedAt": "2026-12-01T08:09:55.348Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "NeetCode-150/0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "NeetCode-150/0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.java",
+          "path": "NeetCode-150/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
+          "sha": "00fa530b92fc453f7b3343394b6fc384aafd2530",
+          "lastSyncedAt": "2026-12-01T08:11:15.278Z"
         }
       ]
     },
