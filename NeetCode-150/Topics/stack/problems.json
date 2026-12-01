@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-01T08:11:49.478Z",
+  "updatedAt": "2026-12-01T08:12:03.214Z",
   "problems": [
     {
       "frontendId": "42",
@@ -84,6 +84,26 @@
           "path": "NeetCode-150/0234-palindrome-linked-list/0234-palindrome-linked-list.java",
           "sha": "9f3fcf58a56352ba6491c7b9a582a6d55a0d56ab",
           "lastSyncedAt": "2026-12-01T08:06:12.807Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "problemName": "0739-daily-temperatures",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+      "folderPath": "NeetCode-150/0739-daily-temperatures/",
+      "readmePath": "NeetCode-150/0739-daily-temperatures/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0739-daily-temperatures.java",
+          "path": "NeetCode-150/0739-daily-temperatures/0739-daily-temperatures.java",
+          "sha": "a0128b94cc7f4a234f61cebcfdbe61467b99123a",
+          "lastSyncedAt": "2026-12-01T08:12:03.214Z"
         }
       ]
     },
