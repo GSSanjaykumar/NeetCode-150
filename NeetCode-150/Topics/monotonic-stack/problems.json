@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-01T08:11:49.478Z",
+  "updatedAt": "2026-12-01T08:12:03.214Z",
   "problems": [
     {
       "frontendId": "42",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.java",
           "sha": "9a38a89d788995abb744d25bdb83c80b22f46179",
           "lastSyncedAt": "2026-12-01T08:11:35.437Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "739",
+      "title": "Daily Temperatures",
+      "slug": "daily-temperatures",
+      "problemName": "0739-daily-temperatures",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/daily-temperatures/",
+      "folderPath": "NeetCode-150/0739-daily-temperatures/",
+      "readmePath": "NeetCode-150/0739-daily-temperatures/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0739-daily-temperatures.java",
+          "path": "NeetCode-150/0739-daily-temperatures/0739-daily-temperatures.java",
+          "sha": "a0128b94cc7f4a234f61cebcfdbe61467b99123a",
+          "lastSyncedAt": "2026-12-01T08:12:03.214Z"
         }
       ]
     },
