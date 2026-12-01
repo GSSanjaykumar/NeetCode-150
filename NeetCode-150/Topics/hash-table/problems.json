@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-01T08:14:20.814Z",
+  "updatedAt": "2026-12-01T08:14:55.214Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "NeetCode-150/0146-lru-cache/0146-lru-cache.java",
           "sha": "1a1b78d8722b3613622172cd8cb3949faf5b8e3b",
           "lastSyncedAt": "2026-12-01T08:04:27.534Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "205",
+      "title": "Isomorphic Strings",
+      "slug": "isomorphic-strings",
+      "problemName": "0205-isomorphic-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/isomorphic-strings/",
+      "folderPath": "NeetCode-150/0205-isomorphic-strings/",
+      "readmePath": "NeetCode-150/0205-isomorphic-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0205-isomorphic-strings.java",
+          "path": "NeetCode-150/0205-isomorphic-strings/0205-isomorphic-strings.java",
+          "sha": "018300f3accc6a3ad538098f0c713f9dc67463cb",
+          "lastSyncedAt": "2026-12-01T08:14:55.214Z"
         }
       ]
     },
