@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T08:07:46.712Z",
+  "updatedAt": "2026-12-01T08:07:58.415Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "NeetCode-150/0287-find-the-duplicate-number/0287-find-the-duplicate-number.java",
           "sha": "60db560991ac18c2c5178d9aea7980bb08733ed0",
           "lastSyncedAt": "2026-12-01T08:04:36.558Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1004",
+      "title": "Max Consecutive Ones III",
+      "slug": "max-consecutive-ones-iii",
+      "problemName": "1004-max-consecutive-ones-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+      "folderPath": "NeetCode-150/1004-max-consecutive-ones-iii/",
+      "readmePath": "NeetCode-150/1004-max-consecutive-ones-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1004-max-consecutive-ones-iii.java",
+          "path": "NeetCode-150/1004-max-consecutive-ones-iii/1004-max-consecutive-ones-iii.java",
+          "sha": "c8dd834e09d0d10998d19aea73db34124160521b",
+          "lastSyncedAt": "2026-12-01T08:07:58.415Z"
         }
       ]
     }
