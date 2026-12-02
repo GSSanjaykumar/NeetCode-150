@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 83 | 47 | 30 | 6 |
+| 85 | 47 | 31 | 7 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 25 days | 61 |
+| 3 days | 25 days | 62 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-06 | 1 |
 | 2026-11-09 | 2 |
 | 2026-11-11 | 5 |
 | 2026-11-12 | 1 |
@@ -28,21 +27,22 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 1 |
 | 2026-11-28 | 1 |
 | 2026-11-30 | 1 |
-| 2026-12-01 | 1 |
+| 2026-12-01 | 2 |
+| 2026-12-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 40 | 48% |
-| Hash Table | 23 | 28% |
-| Two Pointers | 22 | 27% |
+| Array | 40 | 47% |
+| Hash Table | 23 | 27% |
+| Two Pointers | 22 | 26% |
 | String | 21 | 25% |
-| Binary Search | 19 | 23% |
+| Binary Search | 19 | 22% |
 | Math | 16 | 19% |
-| Linked List | 12 | 14% |
+| Linked List | 14 | 16% |
+| Recursion | 10 | 12% |
 | Sorting | 10 | 12% |
-| Recursion | 9 | 11% |
 | Sliding Window | 9 | 11% |
 
 ## Topics
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Interactive](Topics/interactive/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 12 |
+| [Linked List](Topics/linked-list/) | 14 |
 | [Math](Topics/math/) | 16 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Memoization](Topics/memoization/) | 1 |
@@ -81,7 +81,7 @@ Contains topicwise list of solved problems.
 | [Queue](Topics/queue/) | 1 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
-| [Recursion](Topics/recursion/) | 9 |
+| [Recursion](Topics/recursion/) | 10 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 9 |
 | [Sorting](Topics/sorting/) | 10 |
