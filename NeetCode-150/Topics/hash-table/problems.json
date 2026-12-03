@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-03T07:05:54.718Z",
+  "updatedAt": "2026-12-03T07:06:12.462Z",
   "problems": [
     {
       "frontendId": "1",
@@ -23,7 +23,7 @@
           "filename": "0001-two-sum.java",
           "path": "NeetCode-150/0001-two-sum/0001-two-sum.java",
           "sha": "5ef2ab1d75282b349dad217bc0124546b9cec2b8",
-          "lastSyncedAt": "2026-12-03T07:05:54.718Z"
+          "lastSyncedAt": "2026-12-03T07:06:12.462Z"
         }
       ]
     },
