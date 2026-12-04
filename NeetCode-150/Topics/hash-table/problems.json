@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-03T07:06:12.462Z",
+  "updatedAt": "2026-12-04T10:06:52.586Z",
   "problems": [
     {
       "frontendId": "1",
@@ -303,7 +303,7 @@
           "filename": "0242-valid-anagram.java",
           "path": "NeetCode-150/0242-valid-anagram/0242-valid-anagram.java",
           "sha": "c0a45f7ca6040e84ca09f099951b07169f6498c1",
-          "lastSyncedAt": "2026-12-01T08:13:58.384Z"
+          "lastSyncedAt": "2026-12-04T10:06:52.586Z"
         }
       ]
     },
