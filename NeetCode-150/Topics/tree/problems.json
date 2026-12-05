@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "tree",
+    "name": "Tree",
+    "tagId": "20"
+  },
+  "updatedAt": "2026-12-05T07:59:57.699Z",
+  "problems": [
+    {
+      "frontendId": "226",
+      "title": "Invert Binary Tree",
+      "slug": "invert-binary-tree",
+      "problemName": "0226-invert-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/invert-binary-tree/",
+      "folderPath": "NeetCode-150/0226-invert-binary-tree/",
+      "readmePath": "NeetCode-150/0226-invert-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0226-invert-binary-tree.java",
+          "path": "NeetCode-150/0226-invert-binary-tree/0226-invert-binary-tree.java",
+          "sha": "847281f8eb470168c69d0f1856c2282cf92d5580",
+          "lastSyncedAt": "2026-12-05T07:59:57.699Z"
+        }
+      ]
+    }
+  ]
+}
