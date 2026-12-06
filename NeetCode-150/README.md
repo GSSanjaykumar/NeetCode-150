@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 86 | 48 | 31 | 7 |
+| 87 | 49 | 31 | 7 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 25 days | 63 |
+| 2 days | 25 days | 64 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-11 | 5 |
 | 2026-11-12 | 1 |
 | 2026-11-16 | 2 |
 | 2026-11-17 | 1 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-01 | 2 |
 | 2026-12-02 | 1 |
 | 2026-12-05 | 1 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 40 | 47% |
-| Hash Table | 23 | 27% |
-| Two Pointers | 22 | 26% |
+| Array | 40 | 46% |
+| Hash Table | 23 | 26% |
+| Two Pointers | 22 | 25% |
 | String | 21 | 24% |
 | Binary Search | 19 | 22% |
-| Math | 16 | 19% |
+| Math | 16 | 18% |
 | Linked List | 14 | 16% |
-| Recursion | 10 | 12% |
-| Sorting | 10 | 12% |
+| Recursion | 10 | 11% |
+| Sorting | 10 | 11% |
 | Sliding Window | 9 | 10% |
 
 ## Topics
@@ -51,15 +51,15 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 40 |
 | [Binary Search](Topics/binary-search/) | 19 |
-| [Binary Tree](Topics/binary-tree/) | 1 |
+| [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 1 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 2 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
-| [Depth-First Search](Topics/depth-first-search/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
@@ -92,7 +92,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 1 |
+| [Tree](Topics/tree/) | 2 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 22 |
 | [Union-Find](Topics/union-find/) | 1 |
