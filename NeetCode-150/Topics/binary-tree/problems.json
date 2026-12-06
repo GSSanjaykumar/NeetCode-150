@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-06T07:23:44.099Z",
+  "updatedAt": "2026-12-06T07:39:31.457Z",
   "problems": [
     {
       "frontendId": "100",
@@ -24,6 +24,26 @@
           "path": "NeetCode-150/0100-same-tree/0100-same-tree.java",
           "sha": "96c5de5c407a06105cef46cabd491fd929344d06",
           "lastSyncedAt": "2026-12-06T07:23:44.099Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "101",
+      "title": "Symmetric Tree",
+      "slug": "symmetric-tree",
+      "problemName": "0101-symmetric-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+      "folderPath": "NeetCode-150/0101-symmetric-tree/",
+      "readmePath": "NeetCode-150/0101-symmetric-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0101-symmetric-tree.java",
+          "path": "NeetCode-150/0101-symmetric-tree/0101-symmetric-tree.java",
+          "sha": "426644ba271069220a1cc7f03dcbc796762db6a9",
+          "lastSyncedAt": "2026-12-06T07:39:31.457Z"
         }
       ]
     },
