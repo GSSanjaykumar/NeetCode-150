@@ -5,8 +5,28 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-05T08:01:02.395Z",
+  "updatedAt": "2026-12-06T07:23:44.099Z",
   "problems": [
+    {
+      "frontendId": "100",
+      "title": "Same Tree",
+      "slug": "same-tree",
+      "problemName": "0100-same-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/same-tree/",
+      "folderPath": "NeetCode-150/0100-same-tree/",
+      "readmePath": "NeetCode-150/0100-same-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0100-same-tree.java",
+          "path": "NeetCode-150/0100-same-tree/0100-same-tree.java",
+          "sha": "96c5de5c407a06105cef46cabd491fd929344d06",
+          "lastSyncedAt": "2026-12-06T07:23:44.099Z"
+        }
+      ]
+    },
     {
       "frontendId": "226",
       "title": "Invert Binary Tree",
