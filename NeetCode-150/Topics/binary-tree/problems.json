@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-07T08:28:16.890Z",
+  "updatedAt": "2026-12-07T08:50:32.429Z",
   "problems": [
     {
       "frontendId": "100",
@@ -64,6 +64,26 @@
           "path": "NeetCode-150/0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.java",
           "sha": "c7654736a437fc2d34b534ec2e1a5a7bb8b9325a",
           "lastSyncedAt": "2026-12-07T08:04:47.676Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "110",
+      "title": "Balanced Binary Tree",
+      "slug": "balanced-binary-tree",
+      "problemName": "0110-balanced-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/",
+      "folderPath": "NeetCode-150/0110-balanced-binary-tree/",
+      "readmePath": "NeetCode-150/0110-balanced-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0110-balanced-binary-tree.java",
+          "path": "NeetCode-150/0110-balanced-binary-tree/0110-balanced-binary-tree.java",
+          "sha": "8e1288aa8238f6612f85e97bda760e0d75b46703",
+          "lastSyncedAt": "2026-12-07T08:50:32.429Z"
         }
       ]
     },
