@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-07T08:04:47.676Z",
+  "updatedAt": "2026-12-07T08:14:10.466Z",
   "problems": [
     {
       "frontendId": "100",
@@ -64,6 +64,26 @@
           "path": "NeetCode-150/0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.java",
           "sha": "c7654736a437fc2d34b534ec2e1a5a7bb8b9325a",
           "lastSyncedAt": "2026-12-07T08:04:47.676Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "111",
+      "title": "Minimum Depth of Binary Tree",
+      "slug": "minimum-depth-of-binary-tree",
+      "problemName": "0111-minimum-depth-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-depth-of-binary-tree/",
+      "folderPath": "NeetCode-150/0111-minimum-depth-of-binary-tree/",
+      "readmePath": "NeetCode-150/0111-minimum-depth-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0111-minimum-depth-of-binary-tree.java",
+          "path": "NeetCode-150/0111-minimum-depth-of-binary-tree/0111-minimum-depth-of-binary-tree.java",
+          "sha": "72609aab0e89ad8a5535de6d653cffef866f47d9",
+          "lastSyncedAt": "2026-12-07T08:14:10.466Z"
         }
       ]
     },
