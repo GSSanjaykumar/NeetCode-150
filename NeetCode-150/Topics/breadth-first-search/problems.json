@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-07T08:14:10.466Z",
+  "updatedAt": "2026-12-07T08:28:16.890Z",
   "problems": [
     {
       "frontendId": "100",
@@ -83,7 +83,7 @@
           "filename": "0111-minimum-depth-of-binary-tree.java",
           "path": "NeetCode-150/0111-minimum-depth-of-binary-tree/0111-minimum-depth-of-binary-tree.java",
           "sha": "72609aab0e89ad8a5535de6d653cffef866f47d9",
-          "lastSyncedAt": "2026-12-07T08:14:10.466Z"
+          "lastSyncedAt": "2026-12-07T08:28:16.890Z"
         }
       ]
     },
