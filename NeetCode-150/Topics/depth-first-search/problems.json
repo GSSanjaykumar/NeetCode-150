@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-10T07:51:56.948Z",
+  "updatedAt": "2026-12-10T08:21:07.451Z",
   "problems": [
     {
       "frontendId": "100",
@@ -144,6 +144,26 @@
           "path": "NeetCode-150/0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.java",
           "sha": "4680474873135c821762adb7afd94ba6a309ccb6",
           "lastSyncedAt": "2026-12-10T07:51:56.948Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "572",
+      "title": "Subtree of Another Tree",
+      "slug": "subtree-of-another-tree",
+      "problemName": "0572-subtree-of-another-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/subtree-of-another-tree/",
+      "folderPath": "NeetCode-150/0572-subtree-of-another-tree/",
+      "readmePath": "NeetCode-150/0572-subtree-of-another-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0572-subtree-of-another-tree.java",
+          "path": "NeetCode-150/0572-subtree-of-another-tree/0572-subtree-of-another-tree.java",
+          "sha": "73c74b302cbbcfd2b5e57c4e42ccdc35d1657989",
+          "lastSyncedAt": "2026-12-10T08:21:07.451Z"
         }
       ]
     }
