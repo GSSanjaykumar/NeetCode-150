@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-10T07:49:06.999Z",
+  "updatedAt": "2026-12-10T07:51:56.948Z",
   "problems": [
     {
       "frontendId": "100",
@@ -143,7 +143,7 @@
           "filename": "0543-diameter-of-binary-tree.java",
           "path": "NeetCode-150/0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.java",
           "sha": "4680474873135c821762adb7afd94ba6a309ccb6",
-          "lastSyncedAt": "2026-12-10T07:49:06.999Z"
+          "lastSyncedAt": "2026-12-10T07:51:56.948Z"
         }
       ]
     }
