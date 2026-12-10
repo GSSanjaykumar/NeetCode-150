@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dp-on-trees",
+    "name": "DP on Trees",
+    "tagId": "71152"
+  },
+  "updatedAt": "2026-12-10T07:49:06.999Z",
+  "problems": [
+    {
+      "frontendId": "543",
+      "title": "Diameter of Binary Tree",
+      "slug": "diameter-of-binary-tree",
+      "problemName": "0543-diameter-of-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/diameter-of-binary-tree/",
+      "folderPath": "NeetCode-150/0543-diameter-of-binary-tree/",
+      "readmePath": "NeetCode-150/0543-diameter-of-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0543-diameter-of-binary-tree.java",
+          "path": "NeetCode-150/0543-diameter-of-binary-tree/0543-diameter-of-binary-tree.java",
+          "sha": "4680474873135c821762adb7afd94ba6a309ccb6",
+          "lastSyncedAt": "2026-12-10T07:49:06.999Z"
+        }
+      ]
+    }
+  ]
+}
