@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-12T06:59:34.774Z",
+  "updatedAt": "2026-12-15T13:34:36.701Z",
   "problems": [
     {
       "frontendId": "2",
@@ -23,7 +23,7 @@
           "filename": "0002-add-two-numbers.java",
           "path": "NeetCode-150/0002-add-two-numbers/0002-add-two-numbers.java",
           "sha": "f122618d4d1dbec1b7c951205fe132dd220bd867",
-          "lastSyncedAt": "2026-12-12T06:59:34.774Z"
+          "lastSyncedAt": "2026-12-15T13:34:36.701Z"
         }
       ]
     },
