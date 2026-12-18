@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-18T14:21:53.122Z",
+  "updatedAt": "2026-12-18T14:46:03.781Z",
   "problems": [
     {
       "frontendId": "100",
@@ -64,6 +64,26 @@
           "path": "NeetCode-150/0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.java",
           "sha": "54ba534ce55c0116100ca856edb7d485fd6cc296",
           "lastSyncedAt": "2026-12-18T14:21:53.122Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "103",
+      "title": "Binary Tree Zigzag Level Order Traversal",
+      "slug": "binary-tree-zigzag-level-order-traversal",
+      "problemName": "0103-binary-tree-zigzag-level-order-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/",
+      "folderPath": "NeetCode-150/0103-binary-tree-zigzag-level-order-traversal/",
+      "readmePath": "NeetCode-150/0103-binary-tree-zigzag-level-order-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0103-binary-tree-zigzag-level-order-traversal.java",
+          "path": "NeetCode-150/0103-binary-tree-zigzag-level-order-traversal/0103-binary-tree-zigzag-level-order-traversal.java",
+          "sha": "77b9cbc53871f241e06a0c1698bc37aeee66293e",
+          "lastSyncedAt": "2026-12-18T14:46:03.781Z"
         }
       ]
     },
