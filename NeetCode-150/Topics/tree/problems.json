@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-10T08:21:07.451Z",
+  "updatedAt": "2026-12-18T14:10:59.037Z",
   "problems": [
     {
       "frontendId": "100",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0101-symmetric-tree/0101-symmetric-tree.java",
           "sha": "426644ba271069220a1cc7f03dcbc796762db6a9",
           "lastSyncedAt": "2026-12-06T07:39:31.457Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "102",
+      "title": "Binary Tree Level Order Traversal",
+      "slug": "binary-tree-level-order-traversal",
+      "problemName": "0102-binary-tree-level-order-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+      "folderPath": "NeetCode-150/0102-binary-tree-level-order-traversal/",
+      "readmePath": "NeetCode-150/0102-binary-tree-level-order-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0102-binary-tree-level-order-traversal.java",
+          "path": "NeetCode-150/0102-binary-tree-level-order-traversal/0102-binary-tree-level-order-traversal.java",
+          "sha": "54ba534ce55c0116100ca856edb7d485fd6cc296",
+          "lastSyncedAt": "2026-12-18T14:10:59.037Z"
         }
       ]
     },
