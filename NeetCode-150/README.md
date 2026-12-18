@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 93 | 55 | 31 | 7 |
+| 94 | 55 | 32 | 7 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 25 days | 66 |
+| 1 days | 25 days | 67 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-17 | 1 |
 | 2026-11-19 | 1 |
 | 2026-11-20 | 5 |
 | 2026-11-21 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 2 |
 | 2026-12-07 | 3 |
 | 2026-12-10 | 2 |
+| 2026-12-18 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 40 | 43% |
-| Hash Table | 23 | 25% |
-| Two Pointers | 22 | 24% |
-| String | 21 | 23% |
+| Hash Table | 23 | 24% |
+| Two Pointers | 22 | 23% |
+| String | 21 | 22% |
 | Binary Search | 19 | 20% |
 | Math | 16 | 17% |
 | Linked List | 14 | 15% |
 | Recursion | 10 | 11% |
 | Sorting | 10 | 11% |
-| Sliding Window | 9 | 10% |
+| Binary Tree | 9 | 10% |
 
 ## Topics
 
@@ -51,12 +51,12 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 40 |
 | [Binary Search](Topics/binary-search/) | 19 |
-| [Binary Tree](Topics/binary-tree/) | 8 |
+| [Binary Tree](Topics/binary-tree/) | 9 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 5 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 6 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
 | [Depth-First Search](Topics/depth-first-search/) | 8 |
@@ -94,7 +94,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 8 |
+| [Tree](Topics/tree/) | 9 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 22 |
 | [Union-Find](Topics/union-find/) | 1 |
