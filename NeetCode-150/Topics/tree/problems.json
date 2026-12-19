@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-19T07:41:25.514Z",
+  "updatedAt": "2026-12-19T08:01:43.357Z",
   "problems": [
     {
       "frontendId": "100",
@@ -224,6 +224,26 @@
           "path": "NeetCode-150/0572-subtree-of-another-tree/0572-subtree-of-another-tree.java",
           "sha": "73c74b302cbbcfd2b5e57c4e42ccdc35d1657989",
           "lastSyncedAt": "2026-12-10T08:21:07.451Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1448",
+      "title": "Count Good Nodes in Binary Tree",
+      "slug": "count-good-nodes-in-binary-tree",
+      "problemName": "1448-count-good-nodes-in-binary-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+      "folderPath": "NeetCode-150/1448-count-good-nodes-in-binary-tree/",
+      "readmePath": "NeetCode-150/1448-count-good-nodes-in-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1448-count-good-nodes-in-binary-tree.java",
+          "path": "NeetCode-150/1448-count-good-nodes-in-binary-tree/1448-count-good-nodes-in-binary-tree.java",
+          "sha": "6630deaaf2e152731e6cf2e911dcde0890d302e5",
+          "lastSyncedAt": "2026-12-19T08:01:43.357Z"
         }
       ]
     }
