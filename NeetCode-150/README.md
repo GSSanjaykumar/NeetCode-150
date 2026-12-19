@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 96 | 55 | 34 | 7 |
+| 97 | 55 | 35 | 7 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-07 | 3 |
 | 2026-12-10 | 2 |
 | 2026-12-18 | 2 |
-| 2026-12-19 | 1 |
+| 2026-12-19 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 40 | 42% |
+| Array | 40 | 41% |
 | Hash Table | 23 | 24% |
 | Two Pointers | 22 | 23% |
 | String | 21 | 22% |
 | Binary Search | 19 | 20% |
-| Math | 16 | 17% |
-| Linked List | 14 | 15% |
-| Binary Tree | 11 | 11% |
-| Tree | 11 | 11% |
-| Recursion | 10 | 10% |
+| Math | 16 | 16% |
+| Linked List | 14 | 14% |
+| Binary Tree | 12 | 12% |
+| Tree | 12 | 12% |
+| Depth-First Search | 10 | 10% |
 
 ## Topics
 
@@ -51,15 +51,15 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | [Array](Topics/array/) | 40 |
 | [Binary Search](Topics/binary-search/) | 19 |
-| [Binary Tree](Topics/binary-tree/) | 11 |
+| [Binary Tree](Topics/binary-tree/) | 12 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 5 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
-| [Breadth-First Search](Topics/breadth-first-search/) | 8 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 9 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
-| [Depth-First Search](Topics/depth-first-search/) | 9 |
+| [Depth-First Search](Topics/depth-first-search/) | 10 |
 | [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
@@ -94,7 +94,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 21 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 11 |
+| [Tree](Topics/tree/) | 12 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 22 |
 | [Union-Find](Topics/union-find/) | 1 |
