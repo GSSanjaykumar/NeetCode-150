@@ -5,7 +5,7 @@
     "name": "Breadth-First Search",
     "tagId": "22"
   },
-  "updatedAt": "2026-12-18T14:46:03.781Z",
+  "updatedAt": "2026-12-19T07:41:25.514Z",
   "problems": [
     {
       "frontendId": "100",
@@ -124,6 +124,26 @@
           "path": "NeetCode-150/0111-minimum-depth-of-binary-tree/0111-minimum-depth-of-binary-tree.java",
           "sha": "72609aab0e89ad8a5535de6d653cffef866f47d9",
           "lastSyncedAt": "2026-12-07T08:28:16.890Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "199",
+      "title": "Binary Tree Right Side View",
+      "slug": "binary-tree-right-side-view",
+      "problemName": "0199-binary-tree-right-side-view",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-right-side-view/",
+      "folderPath": "NeetCode-150/0199-binary-tree-right-side-view/",
+      "readmePath": "NeetCode-150/0199-binary-tree-right-side-view/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0199-binary-tree-right-side-view.java",
+          "path": "NeetCode-150/0199-binary-tree-right-side-view/0199-binary-tree-right-side-view.java",
+          "sha": "4d761104b6b70d0020b78c45ca2a88627170ffb0",
+          "lastSyncedAt": "2026-12-19T07:41:25.514Z"
         }
       ]
     },
