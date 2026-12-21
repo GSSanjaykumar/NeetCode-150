@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-21T13:07:19.403Z",
+  "updatedAt": "2026-12-21T13:18:00.955Z",
   "problems": [
     {
       "frontendId": "98",
@@ -223,7 +223,7 @@
           "filename": "0230-kth-smallest-element-in-a-bst.java",
           "path": "NeetCode-150/0230-kth-smallest-element-in-a-bst/0230-kth-smallest-element-in-a-bst.java",
           "sha": "6b4740c11d827c3fad19ee9f6b31f023db96d4a0",
-          "lastSyncedAt": "2026-12-21T13:07:19.403Z"
+          "lastSyncedAt": "2026-12-21T13:18:00.955Z"
         }
       ]
     },
