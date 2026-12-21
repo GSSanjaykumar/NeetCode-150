@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "binary-search-tree",
+    "name": "Binary Search Tree",
+    "tagId": "30"
+  },
+  "updatedAt": "2026-12-21T09:22:16.144Z",
+  "problems": [
+    {
+      "frontendId": "235",
+      "title": "Lowest Common Ancestor of a Binary Search Tree",
+      "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+      "problemName": "0235-lowest-common-ancestor-of-a-binary-search-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+      "folderPath": "NeetCode-150/0235-lowest-common-ancestor-of-a-binary-search-tree/",
+      "readmePath": "NeetCode-150/0235-lowest-common-ancestor-of-a-binary-search-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0235-lowest-common-ancestor-of-a-binary-search-tree.java",
+          "path": "NeetCode-150/0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.java",
+          "sha": "249bc2ff4396d55bf01710bdfa2a348303fc1118",
+          "lastSyncedAt": "2026-12-21T09:22:16.144Z"
+        }
+      ]
+    }
+  ]
+}
