@@ -5,7 +5,7 @@
     "name": "Tree",
     "tagId": "20"
   },
-  "updatedAt": "2026-12-21T09:22:16.144Z",
+  "updatedAt": "2026-12-21T09:26:04.457Z",
   "problems": [
     {
       "frontendId": "100",
@@ -203,7 +203,7 @@
           "filename": "0235-lowest-common-ancestor-of-a-binary-search-tree.java",
           "path": "NeetCode-150/0235-lowest-common-ancestor-of-a-binary-search-tree/0235-lowest-common-ancestor-of-a-binary-search-tree.java",
           "sha": "249bc2ff4396d55bf01710bdfa2a348303fc1118",
-          "lastSyncedAt": "2026-12-21T09:22:16.144Z"
+          "lastSyncedAt": "2026-12-21T09:26:04.457Z"
         }
       ]
     },
