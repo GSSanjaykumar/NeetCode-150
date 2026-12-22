@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T13:34:36.701Z",
+  "updatedAt": "2026-12-22T07:09:57.278Z",
   "problems": [
     {
       "frontendId": "2",
@@ -144,6 +144,26 @@
           "path": "NeetCode-150/0168-excel-sheet-column-title/0168-excel-sheet-column-title.java",
           "sha": "f12468832cb679318c35dde5cbe836d7771cf003",
           "lastSyncedAt": "2026-12-01T08:18:05.517Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "172",
+      "title": "Factorial Trailing Zeroes",
+      "slug": "factorial-trailing-zeroes",
+      "problemName": "0172-factorial-trailing-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/factorial-trailing-zeroes/",
+      "folderPath": "NeetCode-150/0172-factorial-trailing-zeroes/",
+      "readmePath": "NeetCode-150/0172-factorial-trailing-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0172-factorial-trailing-zeroes.java",
+          "path": "NeetCode-150/0172-factorial-trailing-zeroes/0172-factorial-trailing-zeroes.java",
+          "sha": "4a5adf336853d7c5b43f25cd1a182a032b900494",
+          "lastSyncedAt": "2026-12-22T07:09:57.278Z"
         }
       ]
     },
