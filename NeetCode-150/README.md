@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 100 | 55 | 38 | 7 |
+| 101 | 55 | 39 | 7 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 25 days | 69 |
+| 2 days | 25 days | 70 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-21 | 1 |
 | 2026-11-24 | 1 |
 | 2026-11-27 | 1 |
 | 2026-11-28 | 1 |
@@ -29,6 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 2 |
 | 2026-12-19 | 2 |
 | 2026-12-21 | 3 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
@@ -39,7 +39,7 @@ Contains topicwise list of solved problems.
 | Two Pointers | 22 | 22% |
 | String | 21 | 21% |
 | Binary Search | 19 | 19% |
-| Math | 16 | 16% |
+| Math | 17 | 17% |
 | Binary Tree | 15 | 15% |
 | Tree | 15 | 15% |
 | Linked List | 14 | 14% |
@@ -76,7 +76,7 @@ Contains topicwise list of solved problems.
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
 | [Lowest Common Ancestor](Topics/lowest-common-ancestor/) | 1 |
-| [Math](Topics/math/) | 16 |
+| [Math](Topics/math/) | 17 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Merge Sort](Topics/merge-sort/) | 1 |
