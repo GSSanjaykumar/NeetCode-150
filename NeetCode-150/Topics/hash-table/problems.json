@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-16T12:52:46.977Z",
+  "updatedAt": "2026-12-23T07:36:42.449Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "NeetCode-150/0076-minimum-window-substring/0076-minimum-window-substring.java",
           "sha": "a281f2e584a1ac461f21c24deadcd259861a42cb",
           "lastSyncedAt": "2026-12-01T08:05:18.137Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "105",
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "problemName": "0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "folderPath": "NeetCode-150/0105-construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "readmePath": "NeetCode-150/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
+          "path": "NeetCode-150/0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
+          "sha": "9a5d1c24ca4f58fa4ee6262126ed5452940cfb85",
+          "lastSyncedAt": "2026-12-23T07:36:42.449Z"
         }
       ]
     },
