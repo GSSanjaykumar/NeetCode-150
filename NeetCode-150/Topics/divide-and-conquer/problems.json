@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-20T12:40:35.234Z",
+  "updatedAt": "2026-12-23T07:36:42.449Z",
   "problems": [
     {
       "frontendId": "4",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0023-merge-k-sorted-lists/0023-merge-k-sorted-lists.java",
           "sha": "11f62cff576dabdb0f363e554ca5b2a39fdb6b5d",
           "lastSyncedAt": "2026-12-01T08:04:15.768Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "105",
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "problemName": "0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "folderPath": "NeetCode-150/0105-construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "readmePath": "NeetCode-150/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
+          "path": "NeetCode-150/0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.java",
+          "sha": "9a5d1c24ca4f58fa4ee6262126ed5452940cfb85",
+          "lastSyncedAt": "2026-12-23T07:36:42.449Z"
         }
       ]
     },
