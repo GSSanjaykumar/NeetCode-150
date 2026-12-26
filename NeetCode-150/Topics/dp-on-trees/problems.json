@@ -5,8 +5,28 @@
     "name": "DP on Trees",
     "tagId": "71152"
   },
-  "updatedAt": "2026-12-10T07:51:56.948Z",
+  "updatedAt": "2026-12-26T07:08:08.816Z",
   "problems": [
+    {
+      "frontendId": "124",
+      "title": "Binary Tree Maximum Path Sum",
+      "slug": "binary-tree-maximum-path-sum",
+      "problemName": "0124-binary-tree-maximum-path-sum",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+      "folderPath": "NeetCode-150/0124-binary-tree-maximum-path-sum/",
+      "readmePath": "NeetCode-150/0124-binary-tree-maximum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0124-binary-tree-maximum-path-sum.java",
+          "path": "NeetCode-150/0124-binary-tree-maximum-path-sum/0124-binary-tree-maximum-path-sum.java",
+          "sha": "b4f00c480f740309a4a39603e6f81abbf17e66c6",
+          "lastSyncedAt": "2026-12-26T07:08:08.816Z"
+        }
+      ]
+    },
     {
       "frontendId": "543",
       "title": "Diameter of Binary Tree",
