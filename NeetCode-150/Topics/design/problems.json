@@ -5,7 +5,7 @@
     "name": "Design",
     "tagId": "25"
   },
-  "updatedAt": "2026-12-01T08:12:24.368Z",
+  "updatedAt": "2026-12-26T10:51:50.622Z",
   "problems": [
     {
       "frontendId": "146",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0155-min-stack/0155-min-stack.java",
           "sha": "cc438f4d2e2765f28704c17eea4748674ecd0f5b",
           "lastSyncedAt": "2026-12-01T08:12:24.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "297",
+      "title": "Serialize and Deserialize Binary Tree",
+      "slug": "serialize-and-deserialize-binary-tree",
+      "problemName": "0297-serialize-and-deserialize-binary-tree",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+      "folderPath": "NeetCode-150/0297-serialize-and-deserialize-binary-tree/",
+      "readmePath": "NeetCode-150/0297-serialize-and-deserialize-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0297-serialize-and-deserialize-binary-tree.java",
+          "path": "NeetCode-150/0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.java",
+          "sha": "c97a14593efbcce5ab15f6f0265286b626bea22d",
+          "lastSyncedAt": "2026-12-26T10:51:50.622Z"
         }
       ]
     },
