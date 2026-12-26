@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-26T11:01:16.437Z",
+  "updatedAt": "2026-12-26T11:02:35.900Z",
   "problems": [
     {
       "frontendId": "98",
@@ -303,7 +303,7 @@
           "filename": "0297-serialize-and-deserialize-binary-tree.java",
           "path": "NeetCode-150/0297-serialize-and-deserialize-binary-tree/0297-serialize-and-deserialize-binary-tree.java",
           "sha": "c97a14593efbcce5ab15f6f0265286b626bea22d",
-          "lastSyncedAt": "2026-12-26T11:01:16.437Z"
+          "lastSyncedAt": "2026-12-26T11:02:35.900Z"
         }
       ]
     },
