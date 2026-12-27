@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-27T07:28:11.393Z",
+  "updatedAt": "2026-12-27T07:29:28.031Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0004-median-of-two-sorted-arrays.java",
           "path": "NeetCode-150/0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.java",
           "sha": "767eeaa14d70909cebb27b1c44054345ec2f4a25",
-          "lastSyncedAt": "2026-12-27T07:28:11.393Z"
+          "lastSyncedAt": "2026-12-27T07:29:28.031Z"
         }
       ]
     },
