@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-02T06:55:27.816Z",
+  "updatedAt": "2027-01-02T07:28:55.563Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "NeetCode-150/0015-3sum/0015-3sum.java",
           "sha": "7579ac9367f9053b11877244e033913a02c75339",
           "lastSyncedAt": "2027-01-02T06:55:27.816Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "16",
+      "title": "3Sum Closest",
+      "slug": "3sum-closest",
+      "problemName": "0016-3sum-closest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/3sum-closest/",
+      "folderPath": "NeetCode-150/0016-3sum-closest/",
+      "readmePath": "NeetCode-150/0016-3sum-closest/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0016-3sum-closest.java",
+          "path": "NeetCode-150/0016-3sum-closest/0016-3sum-closest.java",
+          "sha": "39ed05ad8399b213258da073d7a5a06d946065e7",
+          "lastSyncedAt": "2027-01-02T07:28:55.563Z"
         }
       ]
     },
